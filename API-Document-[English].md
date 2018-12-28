@@ -23,9 +23,7 @@ public static String sha256_HMAC(SortedMap<String, String> paramMap, String secr
     return sha256_HMAC(params, secret);
 }
 
-/**
- * sha256_HMAC encryption
- */
+// sha256_HMAC encryption
 public static String sha256_HMAC(String param, String secret) {
 
     String hash = "";
@@ -45,9 +43,7 @@ public static String sha256_HMAC(String param, String secret) {
     return hash;
 }
 
-/**
- * Converts the encrypted byte array into a string
- */
+// Converts the encrypted byte array into a string
 private static String byteArrayToHexString(byte[] b) {
     StringBuilder hs = new StringBuilder();
     String stmp;
